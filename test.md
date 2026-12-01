@@ -67,9 +67,11 @@
 
 >PS5 Pro附带线材是HDMI2.1，但机器HDMI接口带宽只有32Gbps。
 >
->Switch2附带线材是HDMI2.1，机器HDMI接口带宽是满血48Gbps。
+>Switch2附带线材是HDMI2.1，机器HDMI接口带宽推断只有24–32Gbps（未确定）。
 >
 >Apple tv官网标注HDMI2.1，但实际机器接口带宽只有18Gbps。
+>
+>扩展连接：https://zhuanlan.zhihu.com/p/425789091
 
 <img src="https://raw.githubusercontent.com/zjh-jixiaolin/map_strong/main/image-20230704151823953.png" alt="image-20230704151823953" style="zoom:67%;" />
 
